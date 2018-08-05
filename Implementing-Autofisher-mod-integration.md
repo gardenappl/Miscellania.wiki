@@ -93,3 +93,4 @@ Unfortunately, adding Autofisher support for custom modded biomes is tricky. You
 ### Other Notes
 
 * The `Item fishingRod` parameter is always a Mechanic's Rod (this might change in the future if I decide to add Autofisher upgrades, but just keep that in mind).
+* If you're using the custom biome detection algorithm, don't worry about lag as it will only be called once every 10-20 seconds or so.
