@@ -10,7 +10,7 @@ In order to use Miscellania's hooks, you need to define at least one of these me
 
 `public static void AutofisherCatchFish(Vector2 position, int zoneInfo, Item fishingRod, Item bait, int power, int liquidType, int poolSize, int worldLayer, ref int caughtType, ref bool junk)`
 
-(note that the tModLoader `ModItem.CaughtItemStack` hook is natively supported)
+_(note that the tModLoader `ModItem.CaughtItemStack` hook is natively supported)_
 
 Note that these methods can have any name you want and can be in any class, **but** they must be static and they must have this exact parameter list. For this example, let's assume these methods are inside of a class called `MyFishingTweaks`.
 
@@ -29,6 +29,8 @@ Once you have your hooks ready, you have to register them via `mod.Call()` like 
 		}
 
 ## Using Hooks
+
+### Vanilla Biomes
 
 While these methods are similar to the usual `ModPlayer` fishing hooks, there are some differences. Specifically, you don't have access to any `Player` objects! Instead, you are given a `Vector2 position` parameter, as well as a weird `int zoneInfo` parameter. It is meant to replace the `player.Zone*` properties for determining biomes.
 
@@ -88,4 +90,6 @@ Unfortunately, adding Autofisher support for custom modded biomes is tricky. You
 			return results;
 		}
 
-This should cover all fishing-related situations.
+### Other Notes
+
+* The `Item fishingRod` parameter is always a Mechanic's Rod (this might change in the future if I decide to add Autofisher upgrades, but just keep that in mind).
