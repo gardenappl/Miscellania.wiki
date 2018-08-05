@@ -10,7 +10,7 @@ In order to use Miscellania's hooks, you need to define at least one of these me
 
 `public static void AutofisherCatchFish(Vector2 position, int zoneInfo, Item fishingRod, Item bait, int power, int liquidType, int poolSize, int worldLayer, ref int caughtType, ref bool junk)`
 
-_(note that the tModLoader_ `ModItem.CaughtItemStack` _hook is natively supported)_
+_(the tModLoader_ `ModItem.CaughtItemStack` _hook is natively supported)_
 
 Note that these methods can have any name you want and can be in any class, **but** they must be static and they must have this exact parameter list. For this example, let's assume these methods are inside of a class called `MyFishingTweaks`.
 
