@@ -1,6 +1,6 @@
-Welcome! This guide is meant to teach you how to add Autofisher support to your mod.
+Welcome! This guide is meant to teach you how to add Autofisher support to your mod. If you want a code example to go along with the tutorial, check out the Fishing 2.0 mod source here: https://github.com/rayman89/Fishing3.
 
-Unfortunately, it does not support the standard tModLoader fishing-related hooks, since it's a TileEntity and it doesn't use a ModPlayer. But, Miscellania provides alternative fishing hooks, which are meant to be similar to the tML methods.
+Unfortunately, Miscellania doesn't support the standard tModLoader fishing-related hooks, since it's a TileEntity and it doesn't use a ModPlayer. But, Miscellania provides alternative fishing hooks, which are meant to be similar to the tML methods.
 
 ## Implementing Hooks
 
