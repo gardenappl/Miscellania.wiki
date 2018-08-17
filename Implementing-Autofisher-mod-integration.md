@@ -12,7 +12,7 @@ In order to use Miscellania's hooks, you need to define at least one of these me
 
 _(the tModLoader_ `ModItem.CaughtItemStack` _hook is natively supported)_
 
-Note that these methods can have _any name you want_ and can _be in any class_, **but** they _must be static_ and they must have this exact parameter list. For this example, let's assume these methods are inside of a class called `MyFishingTweaks`.
+Note that these methods can have _any name you want_ and can _be in any class_, **but** they must be `public static` and they must have this exact parameter list. For this example, let's assume these methods are inside of a class called `MyFishingTweaks`.
 
 Once you have your hooks ready, you have to register them via `mod.Call()` like so:
 
